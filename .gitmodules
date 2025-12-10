@@ -1,0 +1,3 @@
+[submodule "Physical-ai-book"] 
+    path = Physical-ai-book 
+    url = https://github.com/codenexusplus/humanoid_book.git 
